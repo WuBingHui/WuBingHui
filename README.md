@@ -1,14 +1,20 @@
 
 # 👋Headline
-Senior Android Engineer | Android App & SDK Architecture | Kotlin | Clean Architecture
-
+Senior Software Engineer | Android & SDK Engineering
 
 # 👋Professional Summary
-Senior Android Engineer with 9+ years of experience building and modernizing Android applications, SDKs, and engineering foundations across multiple product domains, including media, advertising, fintech, e-commerce, live streaming, content platforms, and internal operational systems.
+I'm a software engineer with over 8 years of professional experience, specializing in Android application development, SDK engineering, and software architecture.
 
-Specialized in Kotlin, Coroutines, Flow, Android app architecture, SDK architecture, Clean Architecture, modularization, build system modernization, CI/CD automation, and legacy codebase modernization.
+Throughout my career, I've built products from the ground up, modernized legacy codebases, designed reusable SDKs, and improved engineering foundations across media, advertising, fintech, e-commerce, and live streaming platforms.
 
-Experienced in designing maintainable system boundaries, stable integration interfaces, reusable SDK foundations, and scalable Android architectures aligned with real product constraints.
+My expertise spans Android and SDK architecture, Kotlin, Coroutines, Flow, modularization, API design, software modernization, build systems, and CI/CD automation.
+
+I care about building reliable, maintainable software that can evolve with changing product and business needs. I believe good engineering is about making thoughtful technical decisions, balancing trade-offs, and choosing the right solutions rather than simply adopting the latest technologies.
+
+I enjoy solving complex problems, exploring new technologies, sharing knowledge, and continuously improving how software is designed and developed.
+
+More about my professional experience:
+https://www.cake.me/binghuiwu
 
 
 ![](https://img.shields.io/badge/Code-Kotlin-informational?style=flat&logo=kotlin&logoColor=white&color=0095D5)
