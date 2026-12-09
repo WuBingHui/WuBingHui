@@ -13,8 +13,6 @@ I care about building reliable, maintainable software that can evolve with chang
 
 I enjoy solving complex problems, exploring new technologies, sharing knowledge, and continuously improving how software is designed and developed.
 
-More about my professional experience:
-https://www.cake.me/binghuiwu
 
 
 ![](https://img.shields.io/badge/Code-Kotlin-informational?style=flat&logo=kotlin&logoColor=white&color=0095D5)
